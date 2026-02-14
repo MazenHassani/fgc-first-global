@@ -32,9 +32,13 @@ The challenge explored:
 
 Founded by **Dean Kamen** (co-founder of FIRST), FIRST Global promotes STEM education and careers in the developing world through Olympics-style robotics competitions.
 
+## Our Team
+
+We were a team preparing for FIRST Global Challenge 2018, though we were unable to attend the Mexico City event.
+
 ## What's in here
-- Competition documentation and materials
-- Photos from the Mexico City event
+- Team preparation materials and competition documentation
+- Photos from our robotics work
 - `First Global Challenge.pdf` - Full competition details
 
 ---
